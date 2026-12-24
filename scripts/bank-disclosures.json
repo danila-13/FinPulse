@@ -1,0 +1,124 @@
+{
+  "received": "2026-12-16T15:30:23.696Z",
+  "rows": [
+    {
+      "id": "3279",
+      "ogrn": "1027800000480",
+      "period": "2025-09-30",
+      "scope": "МСФО · группа · обобщённая",
+      "url": "https://www.trust.ru/upload/iblock/73a/43aewu9figi97vwdws1galo3bz2uuioc/%D0%9E%D0%B1%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D0%B6%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%BE%D0%BD%D1%81%D0%BE%D0%BB%D0%B8%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%B7%D0%B0%209%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86%D0%B5%D0%B2%202025%20%D0%B3%D0%BE%D0%B4%D0%B0.pdf#page=3",
+      "unit": "млн ₽",
+      "metrics": {
+        "assets": 55043,
+        "liabilities": 1043961,
+        "equity": -988918
+      }
+    },
+    {
+      "id": "3279",
+      "ogrn": "1027800000480",
+      "period": "2024-12-31",
+      "scope": "МСФО · группа · обобщённая",
+      "url": "https://www.trust.ru/upload/iblock/73a/43aewu9figi97vwdws1galo3bz2uuioc/%D0%9E%D0%B1%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D0%B6%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%BE%D0%BD%D1%81%D0%BE%D0%BB%D0%B8%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%B7%D0%B0%209%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86%D0%B5%D0%B2%202025%20%D0%B3%D0%BE%D0%B4%D0%B0.pdf#page=3",
+      "unit": "млн ₽",
+      "metrics": {
+        "assets": 49726,
+        "liabilities": 929983,
+        "equity": -880257
+      }
+    },
+    {
+      "id": "3475",
+      "ogrn": "1077711000157",
+      "period": "2023-12-31",
+      "scope": "РСБУ · банк · раскрытие банка",
+      "url": "https://v.icbc.com.cn/userfiles/resources/icbc/haiwai/moscow/download/2024/icbc_bank_summary_ras_2023_master.pdf#page=5",
+      "unit": "тыс. ₽",
+      "metrics": {
+        "assets": 378806694,
+        "liabilities": 331926856,
+        "equity": 46879838,
+        "profit": 21104171
+      }
+    },
+    {
+      "id": "3475",
+      "ogrn": "1077711000157",
+      "period": "2024-06-30",
+      "scope": "РСБУ · банк · раскрытие банка",
+      "url": "https://v.icbc.com.cn/userfiles/resources/icbc/haiwai/moscow/download/2024/the-reporting-in-2-quarter-2024.pdf#page=1",
+      "unit": "тыс. ₽",
+      "metrics": {
+        "assets": 461950835,
+        "liabilities": 409469773,
+        "equity": 52481062,
+        "profit": 11615913
+      }
+    },
+    {
+      "id": "2309",
+      "ogrn": "1027739857551",
+      "period": "2023-09-30",
+      "scope": "РСБУ · банк · архив ЦБ",
+      "url": "https://cbr.ru/banking_sector/credit/coinfo/f806/1904/?dt=202310&regnum=2309",
+      "unit": "тыс. ₽",
+      "metrics": {
+        "assets": 521822525,
+        "liabilities": 495354339
+      }
+    },
+    {
+      "id": "1751",
+      "ogrn": "1107711000022",
+      "period": "2015-12-31",
+      "scope": "РСБУ · банк · архивная копия",
+      "url": "https://cdn.financemarker.ru/reports/2016/MOEX/M/MOBB_2016_12_Y_%D0%A0%D0%A1%D0%91%D0%A3.pdf#page=7",
+      "unit": "тыс. ₽",
+      "metrics": {
+        "assets": 341545755,
+        "liabilities": 447515408,
+        "equity": -105969653
+      },
+      "label": "Форма 806 за 2016 год · на начало года"
+    },
+    {
+      "id": "2309",
+      "ogrn": "1027739857551",
+      "period": "2022-12-31",
+      "scope": "РСБУ · банк · архив ЦБ",
+      "url": "https://cbr.ru/banking_sector/credit/coinfo/f806/1904/?dt=202310&regnum=2309",
+      "unit": "тыс. ₽",
+      "metrics": {
+        "assets": 397853666,
+        "liabilities": 376898938
+      },
+      "label": "Форма 806 · предыдущий год"
+    },
+    {
+      "id": "3279",
+      "ogrn": "1027800000480",
+      "period": "2025-03-31",
+      "scope": "РСБУ · банк · архив ЦБ",
+      "url": "https://cbr.ru/banking_sector/credit/coinfo/f806/1904/?dt=202504&regnum=3279",
+      "unit": "тыс. ₽",
+      "metrics": {
+        "assets": 59922040,
+        "liabilities": 1339691588,
+        "equity": -1279769548
+      }
+    },
+    {
+      "id": "3279",
+      "ogrn": "1027800000480",
+      "period": "2024-12-31",
+      "scope": "РСБУ · банк · архив ЦБ",
+      "url": "https://cbr.ru/banking_sector/credit/coinfo/f806/1904/?dt=202504&regnum=3279",
+      "unit": "тыс. ₽",
+      "metrics": {
+        "assets": 68122151,
+        "liabilities": 1346218347,
+        "equity": -1278096196
+      }
+    }
+  ]
+}

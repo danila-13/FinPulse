@@ -1,0 +1,27 @@
+name: finpulse-updated
+services:
+  postgres:
+    image: postgres:17.11-alpine
+    restart: unless-stopped
+    stop_grace_period: 45s
+    container_name: finpulse-updated-postgres
+    environment:
+      POSTGRES_DB: finpulse_live
+      POSTGRES_USER: finpulse_app
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+    secrets: [db_password]
+    ports:
+      - "127.0.0.1:${FINPULSE_DB_PORT:-5435}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U finpulse_app -d finpulse_live"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+volumes:
+  pgdata:
+    name: finpulse_updated_pgdata
+secrets:
+  db_password:
+    file: .secrets/postgres
